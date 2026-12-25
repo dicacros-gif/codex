@@ -1,0 +1,635 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head prefix="og: http://ogp.me/ns#">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta charset="utf-8" />
+    <meta http-equiv="content-language" content="ko" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    
+    <meta name="viewport" content="width=device-width" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="robots" content="index,follow" />
+    <meta name="googlebot" content="index,follow" />
+    <meta name="NaverBot" content="All" />
+    <meta name="NaverBot" content="index,follow" />
+    <meta name="Yeti" content="All" />
+    <meta name="Yeti" content="index,follow" />
+    <title>한투 레버리지미국채30년 ETN | ETN Snapshot | ETF/ETN 정보 | Company Guide</title>
+    <link rel="shortcut icon" sizes="16x16 24x24 32x32 64x64" type="image/x-icon" href="/favicon.ico?ver=1">
+    <meta name="description" content="에프앤가이드 상장기업분석" />
+    <meta name="image" content="" />
+    <meta name="keywords" content="에프앤가이드, 에프엔가이드, FnGuide, fn가이드" />
+    <meta name="author" content="에프앤가이드" />
+    <meta name="copyright" content="Copyright© FnGuide Inc. All rights reserved." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="에프앤가이드" />
+    <meta property="og:description" content="에프앤가이드 상장기업분석" />
+    <meta property="og:image" content="" />
+    <meta property="og:url" content="" />
+    <meta name="dtyp" content="R" />
+    <meta name="sno" content="1" />
+    
+    <link href="https://wcompcdn.fnguide.com/bundles/jquery/css?ver=20261117125055" rel="stylesheet"/>
+
+    <link href="https://wcompcdn.fnguide.com/bundles/css?ver=20261117125055" rel="stylesheet"/>
+
+    <script src="https://wcompcdn.fnguide.com/bundles/jquery/core?ver=20261117125055"></script>
+<script>(window.jQuery)||document.write('<script src="/bundles/jquery/core"><\/script>');</script>
+
+    <script src="https://wcompcdn.fnguide.com/bundles/jquery?ver=20261117125055"></script>
+
+    <script src="https://wcompcdn.fnguide.com/bundles/jsfile?ver=20261117125055"></script>
+    
+</head>
+<body class="">
+    <div class="fng_body ">
+        <div class="fng_wrap">
+            <!-- Str : HEADER -->
+            
+
+    <div class="headwrap">
+        <div class="headertop">
+            <h1><a class="menu_link" href="/CompanyInfo/Snapshot"><span> 상장기업분석 </span></a></h1>
+                <div class="hdt_center">
+                    <a href="https://help-center.fnguide.com/ko/articles/%EC%99%80%EC%9D%B4%EC%A6%88%EB%A6%AC%ED%8F%AC%ED%8A%B8--%EB%A6%AC%ED%83%80%EB%AF%BC-%EA%B2%B0%ED%95%A9%EC%9A%94%EA%B8%88%EC%A0%9C-%EC%B6%9C%EC%8B%9C-8384bf2c" target="_blank" class="hdt_bnr" style="background-image:url(../../Contents/images/fngc_topBnr_bg_default.png);">
+                        <strong>
+                            <span class="txt1" style="background-image:url(../../Contents/images/fngc_topBnr_txt_default.png?v260930);width:300px;height:40px;background-size:100%;">
+                                <i class="hide">PC+모바일 리포트 무제한</i>
+                            </span>
+                            <span class="txt2" style="background-image:url(../../Contents/images/fngc_topBnr_txt_default_hover.png?v260930);width:300px;height:40px;background-size:100%;">
+                                <i class="hide">월 2만원에 리타민 추가 구독</i>
+                            </span>
+                        </strong>
+                    </a>
+                </div>
+            <div class="hdt_rgt">
+                <form name="frmMain" method="get">
+                    <div class="input_ty1 lk_in">
+                        <input type="text" id="searchCompany" title="정확한 종목명 또는 종목코드 입력(잘모를 경우 다음 종목찾기 링크 이용)" placeholder="종목명 또는 종목코드 입력" autocomplete="off" />
+                        <button type="button" class="btn_lookup" title="종목검색팝업 새창열기"><span class="htxt">열기</span></button>
+                    </div>
+                    <button type="button" onClick="GoPrint();" class="btn_ty1"><span>인쇄</span></button>
+                </form>
+            </div>
+        </div>
+        <div class="headergnb" id="compGnb">
+            <ul class="gnb_dp1wrap">
+                <!-- [개발] 페이지 이동시 class : gnb_ac 적용 -->
+                <li class="gnb_dp1 ">
+                    <a href="/CompanyInfo/Snapshot" class="menu_link">기업정보</a>
+                    <ul class="gnb_dp2wrap gnb_n1">
+                        <li class="gnb_dp2 gnb_dp2_start">
+                            <a href="/CompanyInfo/Snapshot" class="menu_link ">Snapshot</a>
+                            <a href="/CompanyInfo/Information" class="menu_link ">기업개요</a>
+                            <a href="/CompanyInfo/Finance" class="menu_link ">재무제표</a>
+                            <a href="/CompanyInfo/FinanceRatio" class="menu_link ">재무비율</a>
+                            <a href="/CompanyInfo/Invest" class="menu_link ">투자지표</a>
+                            <a href="/CompanyInfo/Consensus" class="menu_link ">컨센서스</a>
+                        </li>
+                        <li class="gnb_dp2">
+                            <a href="/CompanyInfo/ShareAnalysis" class="menu_link ">지분분석</a>
+                            <a href="/CompanyInfo/SectorAnalysis" class="menu_link ">업종분석</a>
+                            <a href="/CompanyInfo/Comparison" class="menu_link ">경쟁사비교</a>
+                            <a href="/CompanyInfo/Disclosure" class="menu_link ">거래소공시</a>
+                            <a href="/CompanyInfo/Dart" class="menu_link ">금감원공시</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="gnb_dp1  gnb_ac">
+                    <a href="/Etp/EtfSnapshot" class="menu_link ac">ETF/ETN 정보</a>
+                    <ul class="gnb_dp2wrap gnb_n2">
+                        <li class="gnb_dp2 gnb_dp2_start">
+                            <a href="/Etp/EtfSnapshot" class="menu_link ">ETF Snapshot</a>
+                            <a href="/Etp/EtfAnalysis" class="menu_link ">성과 및 위험분석</a>
+                            <a href="/Etp/EtnSnapshot" class="menu_link ac">ETN Snapshot</a>
+                        </li>
+                    </ul>
+                </li>
+                
+                
+                <li class="gnb_dp1 ">
+                    <a href="/Consensus/TargetPriceGap" class="menu_link">컨센서스 스크리닝</a>
+                    <ul class="gnb_dp2wrap gnb_n5">
+                        <li class="gnb_dp2 gnb_dp2_start">
+                            <a href="/Consensus/TargetPriceGap" class="menu_link ">목표주가 괴리율</a>
+                            <a href="/Consensus/UpDownRatio" class="menu_link ">컨센서스 상/하향 비율</a>
+                            <a href="/Consensus/EarningSurprise" class="menu_link ">어닝서프라이즈</a>
+                            <a href="/Consensus/TurnAround" class="menu_link ">턴어라운드</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="gnb_dp1 ">
+                    <a href="/Ranking/SectorRank" class="menu_link">랭킹 분석</a>
+                    <ul class="gnb_dp2wrap gnb_n6">
+                        <li class="gnb_dp2 gnb_dp2_start">
+                            <a href="/Ranking/SectorRank" class="menu_link ">업종별 순위</a>
+                            <a href="/Ranking/IdxRank" class="menu_link ">지표별 순위</a>
+                            <a href="/Ranking/EtfRank" class="menu_link ">ETF 순위</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="gnb_dp1 ">
+                    <a href="/Calendar/CompCalendar" class="menu_link">캘린더</a>
+                    <ul class="gnb_dp2wrap gnb_n7">
+                        <li class="gnb_dp2 gnb_dp2_start"></li>
+                    </ul>
+                </li>
+                <li class="gnb_dp1 ">
+                    <a href="/SideInfo/CorporationList" class="menu_link">부가정보</a>
+                    <ul class="gnb_dp2wrap gnb_n8">
+                        <li class="gnb_dp2 gnb_dp2_start">
+                            
+                            <a href="/SideInfo/CorporationList" class="menu_link ">기업주소록</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="gnb_dp1 ">
+                    <a href="/Help/Guide" class="menu_link">이용안내</a>
+                    <ul class="gnb_dp2wrap gnb_n9">
+                        <li class="gnb_dp2 gnb_dp2_start"></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+
+            <div class="ad_vertical">
+                <div class="ad_left" style="position:fixed;top: 150px;width:300px;height:600px;margin-left:-320px;">
+                    <a href="https://help-center.fnguide.com/ko/articles/%EC%99%80%EC%9D%B4%EC%A6%88%EB%A6%AC%ED%8F%AC%ED%8A%B8--%EB%A6%AC%ED%83%80%EB%AF%BC-%EA%B2%B0%ED%95%A9%EC%9A%94%EA%B8%88%EC%A0%9C-%EC%B6%9C%EC%8B%9C-ddd55871" target="_blank" style="display:block;width:100%;height:100%;">
+                        <img src="../../Contents/images/fngc_leftBnr_img_default.png" alt="이제 모바일에서도 리포트를 자유롭게! 지금 확인하기" style="width:100%;height:100%;">
+                    </a>
+                </div>
+                <div class="ad_right" style="position:fixed;top:150px;width:300px;height:600px;margin-left:1028px;">
+                    <a href="https://help-center.fnguide.com/ko/articles/%EC%99%80%EC%9D%B4%EC%A6%88%EB%A6%AC%ED%8F%AC%ED%8A%B8--%EB%A6%AC%ED%83%80%EB%AF%BC-%EA%B2%B0%ED%95%A9%EC%9A%94%EA%B8%88%EC%A0%9C-%EC%B6%9C%EC%8B%9C-ddd55871" target="_blank" style="display:block;width:100%;height:100%;">
+                        <img src="../../Contents/images/fngc_rightBnr_img_default.png" alt="와이즈리포트 회원이라면 리타민을 월 22,000원에. 정가 대비 75% 할인!" style="width:100%;height:100%;">
+                    </a>
+                </div>
+            </div>
+        <!-- End : 사이드 배너 -->
+
+    </div>
+
+            <!-- End : HEADER -->
+            <!-- Str : CONTAINER -->
+            <div class="contwrap" id="compBody">
+                
+<!-- STR : 공통기업개요 -->
+
+<input id="cmp_nm" name="cmp_nm" type="hidden" value="한투 레버리지미국채30년 ETN" />
+
+<div class="section ul_corpinfo">
+    <div class="corp_group1">
+        <h1>한투 레버리지미국채30년 ETN </h1>
+        <h2>570109</h2>
+        <span class="etc1">|</span>
+        <h3>KIS Leverage U.S. Treasury 30-Year ETN</h3>
+        <span class="etc1">|</span>
+        <span id="urlinfo"><a href="http:// www.TRUEETN.com" class="btn_shome" target="_blank" title="http:// www.TRUEETN.com"><span>home</span></a></span>
+        <p class="stxt_group">
+            <span class="stxt stxt1" id="inst_nm">한국투자증권</span>
+        </p>
+    </div>
+    <div class="corp_group4">
+        <dl>
+            <dt class="fl">벤치마크</dt>
+            <dd class="fl">KAP 레버리지 미국채 30년 지수(총수익)</dd>
+        </dl>
+    </div>
+</div>
+<!-- END: 공통기업개요 -->
+
+<div class="section ul_de">
+    <!-- 시세현황, 주가, 상대수익률 -->
+    <div class="ul_col2wrap">
+        
+        <div class="ul_col2_l">
+            <div class="ul_wrap">
+                <div class="um_topbar botbd_n bmshadow">
+                    <div class="topbar_wrap">
+                        <div class="topbar_lft">
+                            <h2>시세현황</h2>
+                            <span class="date" id="date">[2026.12.24]</span>
+                        </div>
+                        <div class="topbar_rgt">
+                            <span class="txt1">단위 : 백만원, 주, %</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="um_table" id="body_sise">
+                    <table class="us_table_ty1 table-hb thbg_g h_fix zigbg_no">
+                        <caption class="cphidden">시세현황</caption>
+                        <colgroup>
+                            <col />
+                            <col />
+                        </colgroup>
+                        <tbody>
+                            <tr class="rwf">
+                                <th class="l clf" scope="row">
+                                    <div>전일종가/전일대비<span class="csize">(원)</span></div>
+                                </th>
+                                <td class="r cle">14,350 /<span class="tcb">-5</span> (-0.03%)</td>
+                            </tr>
+                            <tr class="">
+                                <th class="l clf" scope="row">
+                                    <div>52주 최고가<span class="csize">(원)</span></div>
+                                </th>
+                                <td class="r cle">19,265</td>
+                            </tr>
+                            <tr class="">
+                                <th class="l clf" scope="row">
+                                    <div>52주 최저가<span class="csize">(원)</span></div>
+                                </th>
+                                <td class="r cle">13,125</td>
+                            </tr>
+                            <tr class="">
+                                <th class="l clf" scope="row">
+                                    <div>수익률<span class="csize">(1M/3M/6M/1Y,%)</span></div>
+                                </th>
+
+                                <td class="r cle">
+                                    <span class="tcb">-3.4</span>
+                                    /<span class="tcb">-3.98</span>
+                                    /<span class="tcb">-23.08</span>
+                                    /<span class="tcb">-20.06</span>
+                                </td>
+                            </tr>
+                            <tr id="" class="">
+                                <th class="l clf" scope="row">
+                                    <div>시가총액</div>
+                                </th>
+                                <td class="r cle">
+                                    7,175
+                                </td>
+                            </tr>
+                            <tr id="" class="">
+                                <th class="l clf" scope="row">
+                                    <div>총 주식수</div>
+                                </th>
+                                <td class="r cle">
+                                    500,000
+                                </td>
+                            </tr>
+                            <tr id="" class="">
+                                <th class="l clf" scope="row">
+                                    <div>외국인비중</div>
+                                </th>
+                                <td class="r cle">
+                                    0
+                                </td>
+                            </tr>
+                            <tr id="" class="">
+                                <th class="l clf" scope="row">
+                                    <div>거래량<span class="csize">(20일 평균, 주)</span></div>
+                                </th>
+                                <td class="r cle">
+                                    1
+                                </td>
+                            </tr>
+                            <tr id="" class="rwe">
+                                <th class="l clf" scope="row">
+                                    <div>거래대금<span class="csize">(20일 평균, 원)</span></div>
+                                </th>
+                                <td class="r cle">
+                                    16,798
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        
+        <div class="ul_col2_r">
+            <div class="ul_wrap">
+                <div class="um_topbar bmshadow">
+                    <div class="topbar_wrap">
+                        <div class="topbar_lft">
+                            <h2>주가, 상대수익률</h2>
+                        </div>
+                        <div class="topbar_rgt">
+                        </div>
+                    </div>
+                </div>
+                <div class="um_chart chart_ht1">
+                    <div class="chart_wrap" id="ETN_01"> </div>
+                </div>
+                <div class="um_comment">
+                    <button type="button" onclick="cmView(this)" class="comment_wrap btn_cm cmhidden">
+                        <ul>
+                            <li>* 상대수익률은 조회시작일의 값을 100포인트로 변환하여 산출된 값입니다.</li>
+                            <li>* 특정일의 상대수익률 포인트는 (특정일의 지수 및 주가/조회 기준 시작점의 지수 및 주가)*100 입니다. </li>
+                        </ul>
+                        <span class="cmtext"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- 상품현황 -->
+    <div class="ul_wrap">
+        <div class="um_topbar botbd_n bmshadow">
+            <div class="topbar_wrap">
+                <div class="topbar_lft">
+                    <h2>상품 현황</h2>
+                </div>
+                <div class="topbar_rgt">
+                    <span class="txt1">단위 : 원, %</span>
+                </div>
+            </div>
+        </div>
+        <div class="um_table">
+            <table class="us_table_ty1 thbg_g table-hb h_fix zigbg_no">
+                <caption class="cphidden">상품 현황</caption>
+                <colgroup>
+                    <col style="width: 20%;" />
+                    <col />
+                    <col style="width: 20%;" />
+                    <col />
+                </colgroup>
+                <tbody id="body_sangpoom1">
+                            <tr id="" class="rwf  ">
+                                <th class="l clf" scope="row">
+                                    <div>발행증권사</div>
+                                </th>
+                                <td class="r">한국투자증권 </td>
+                                <th class="l" scope="row">
+                                    <div>제비용(%)</div>
+                                </th>
+                                <td class="r cle">0.25</td>
+                            </tr>
+                            <tr id="" class="  ">
+                                <th class="l clf" scope="row">
+                                    <div>유동성공급자(LP)</div>
+                                </th>
+                                <td class="r">한국증권 </td>
+                                <th class="l" scope="row">
+                                    <div>중도상환단위</div>
+                                </th>
+                                <td class="r cle">50,000</td>
+                            </tr>
+                            <tr id="" class="  ">
+                                <th class="l clf" scope="row">
+                                    <div>최초발행일</div>
+                                </th>
+                                <td class="r">2024/09/27 </td>
+                                <th class="l" scope="row">
+                                    <div>중도상환수수료율 (%)</div>
+                                </th>
+                                <td class="r cle">2</td>
+                            </tr>
+                            <tr id="" class="  ">
+                                <th class="l clf" scope="row">
+                                    <div>존속기간</div>
+                                </th>
+                                <td class="r">27개월 </td>
+                                <th class="l" scope="row">
+                                    <div>분배금 기준일</div>
+                                </th>
+                                <td class="r cle">해당사항 없음</td>
+                            </tr>
+                            <tr id="" class=" rwe ">
+                                <th class="l clf" scope="row">
+                                    <div>상장일</div>
+                                </th>
+                                <td class="r">2024/10/08 </td>
+                                <th class="l" scope="row">
+                                    <div>만기일</div>
+                                </th>
+                                <td class="r cle">2034/09/22</td>
+                            </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <!-- 발행사 신용 - 2026.07 신용등급 서비스 제외 -->
+    
+    <!-- 상품설명 -->
+    <div class="ul_wrap">
+        <div class="um_topbar bmshadow">
+            <div class="topbar_wrap">
+                <div class="topbar_lft">
+                    <h2>상품설명</h2>
+                    <!-- <span class="date">[2014/10 분기]</span> -->
+                </div>
+            </div>
+        </div>
+        <div class="um_bssummary">
+            <!--<div style="white-space:pre-line">-->
+            <div style="">
+가. 전략 기초지수는 KAP 레버리지 미국채 30년 지수(총수익)이며, 이는 30년 미국채 5종목의 일일수익률을 발행사가 제공하는 레버리지를 이용하여 양의 2배수로 추종하는 지수입니다. 미국채 30년물이 상승할 경우 수익이 발생하는 상품입니다.  나. 유니버스 미국채 30년물   다. 편입/편출 기준 최근 발행된 순서대로 5종목 20% 동일비중   라. 정기변경일 신규 채권 발행 익월 첫 영업일  마. 분배금 미지급  바. 환헤지 여부 본 증권은 환헤지를 수행하지 않는 환노출형 상품입니다. 따라서 기초지수의 현재가(USD)에 변동이 없다 하더라도 원달러 환율의 변동에 따라 ETN의 지표가치가 변동합니다. 	             </div>
+        </div>
+    </div>
+    <!-- 기초지수 구성종목, 지수 구성비율 -->
+    <div class="ul_col2wrap">
+        
+        <div class="ul_col2_l">
+            <div class="ul_wrap">
+                <div class="um_topbar bmshadow">
+                    <div class="topbar_wrap">
+                        <div class="topbar_lft">
+                            <h2>기초지수 구성종목</h2>
+                            <span class="date">[상위 8개]</span>
+                        </div>
+                        <div class="topbar_rgt">
+                            <span class="txt1 mg_r5">단위 : %</span>
+                            <!--[개발] 아래 a태그 전체보기 버튼이 운영에서 display:none 처리되고 있습니다. 미사용 버튼인 경우 주석처리 필요할듯-->
+                            <!--
+                            <button type="button" class="us_btn_txty1 fl mg_r5 cor_b">
+                                <div id="divViewAll">전체보기</div>
+                            </button>
+                            -->
+                        </div>
+                    </div>
+                </div>
+                <div class="um_table" id="tbl_idx">
+                    <table class="us_table_ty1 h_fix notres">
+                        <caption class="cphidden">기초지수 구성종목</caption>
+                        <colgroup>
+                            <col />
+                            <col />
+                        </colgroup>
+                        <thead>
+                            <tr class="th_b">
+                                <th class="clf" scope="col">종목명</th>
+                                <th class="cle" scope="col">구성비</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                    <script type="text/template" id="tmpl_tbl_idx">
+                        <% if(res.length > 0) {
+                        var maxLength = 0;
+                        if (res.length > 8){ maxLength = 8 }else{ maxLength = res.length  }
+                        %>
+                        <% for (var i = 0 ; i < maxLength ; i++) { %>
+                        <tr id="" class="ref">
+                            <th class="l clf" scope="row">
+                                <div><%= res[i].NM %></div>
+                            </th>
+                            <td class="r cle"><%= FnGuideUtil.Format.currencyFixed(  res[i].VAL1, res[i].DIGIT,'-') %></td>
+                        </tr>
+                        <% } %>
+                        <% } else {  %>
+                        <tr class="ref">
+                            <th class="cle c" colspan="2"> 데이터가 없습니다.</th>
+                        </tr>
+                        <% }%>
+                    </script>
+                </div>
+            </div>
+        </div>
+        
+        <div class="ul_col2_r">
+            <div class="ul_wrap">
+                <div class="um_topbar bmshadow">
+                    <div class="topbar_wrap">
+                        <div class="topbar_lft">
+                            <h2>지수 구성비율</h2>
+                        </div>
+                        <div class="topbar_rgt">
+                            <span class="txt1">단위 : %</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="um_chart chart_ht1">
+                    <div class="chart_wrap" id="ETN_02">  </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- 주가/지표가치/괴리율, 거래량 추이 -->
+    <div class="ul_col2wrap" style="display:block;">
+        
+        <div class="ul_col2_l">
+            <div class="ul_wrap">
+                <div class="um_topbar bmshadow">
+                    <div class="topbar_wrap">
+                        <div class="topbar_lft">
+                            <h2>주가/지표가치/괴리율</h2>
+                        </div>
+                        <div class="topbar_rgt">
+                        </div>
+                    </div>
+                </div>
+                <div class="um_chart chart_ht1">
+                    <div class="chart_wrap" id="ETN_03"> </div>
+                </div>
+                <div class="um_comment">
+                    <button type="button" onclick="cmView(this)" class="comment_wrap btn_cm cmhidden">
+                        <ul>
+                            <li>* 기초자산 종가 확정시간의 차이로 실제 시장 괴리율과 차이가 발생할 수 있음.</li>
+                        </ul>
+                        <span class="cmtext"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="ul_col2_r">
+            <div class="ul_wrap">
+                <div class="um_topbar bmshadow">
+                    <div class="topbar_wrap">
+                        <div class="topbar_lft">
+                            <h2>거래량 추이</h2>
+                        </div>
+                        <div class="topbar_rgt">
+                        </div>
+                    </div>
+                </div>
+                <div class="um_chart chart_ht1">
+                    <div class="chart_wrap" id="ETN_04"> </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+            </div>
+            <!-- End : CONTAINER-->
+            <!-- Str : FOOTER -->
+            
+
+<div class="bootomwrap">
+    <div class="ul_bottom">
+        <div class="ul_bottomwrap">
+            <a href="http://www.fnguide.com" class="link_txt" target="_blank"><span>fnguide.com</span></a>
+                <div class="txtbox">
+                    <p class="txt">FnGuide에서 제공하는 정보는 신뢰할 만한 자료 및 정보로부터 얻어진 것이나 그 정확성이나 완전성을 보장 할 수 없으며, 시간이 경과함에 따라 변경될 수 있습니다. 따라서 정보의 오류, 누락에 대하여 FnGuide 또는 FnGuide에 자료를 제공하는 회사에서는 그 결과에 대해 법적인 책임을 지지 않습니다. 모든 콘텐츠에 대한 저작권은 FnGuide에 있으며 사전 허가없이 이를 무단으로 사용하거나, 데이터 베이스화 할 경우 민형사상 책임을 물을 수 있습니다.</p>
+                </div>
+        </div>
+
+    </div>
+</div>
+<!-- 툴팁 -->
+<div class="ul_tip_a" style="display: none;">
+    <i class="arrow_top"></i>
+    <dl id="tip_a_cont"></dl>
+</div>
+<div class="ul_tip_b" style="display: none;width: 352px;top:1000px;left: 100px;">
+    <i class="arrow_top"></i>
+    <div class="um_table" id="ul_tip_b_table">
+        <table class="us_table_ty2 h_fix zigbg_no">
+            <caption class="cphidden">캡션</caption>
+            <colgroup>
+                <col>
+                <col>
+            </colgroup>
+            <thead>
+                <tr class="th_b">
+                    <th scope="row" class="clf">헤더</th>
+                    <th scope="row" class="cle">헤더</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="rwf">
+                    <td class="clf">내용</td>
+                    <td class="cle tcb">내용</td>
+                </tr>
+                <tr class="zigbg_in">
+                    <td class="clf">내용</td>
+                    <td class="cle">내용</td>
+                </tr>
+                <tr>
+                    <td class="clf">내용</td>
+                    <td class="cle">내용</td>
+                </tr>
+                <tr class="zigbg_in">
+                    <td class="clf">내용</td>
+                    <td class="cle">내용</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+            <!-- End : FOOTER -->
+        </div>
+    </div>
+    <input type="hidden" id="menu_id" value="2" />
+    <input type="hidden" id="sub_menu_id" value="3" />
+    <input type="hidden" id="c_id" value="AA" />
+    <input type="hidden" id="cmp_cd" value="570109" />
+    <input type="hidden" id="defaultCompanyCode" value="005930" />
+    <input type="hidden" id="defaultEtfCode" value="102780" />
+    <input type="hidden" id="defaultEtnCode" value="580010" />
+    <input type="hidden" id="menu_type" value="01" />
+    <input type="hidden" id="lang" value="KR" />
+
+    <script src="/bundles/common?v=8zWhYoEXfyGPq5Y9Ph4pwB6CTxp82viYSgErt0q7vt41"></script>
+
+    
+    <script src="/Scripts/etp-etnSnapshot?v=HDfQ2ghqzLDf06G_0e_qgPamE2rYNxurd-PuVDkIvK01"></script>
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+            etnsnapshot.init({
+                cmp_cd: '570109',
+                ratioChart: {"data":[{"DT":"2025/12/24","VAL1":100.0,"VAL2":100.0,"VAL3":17950.0},{"DT":"2025/12/26","VAL1":100.51,"VAL2":99.526,"VAL3":17865.0},{"DT":"2025/12/29","VAL1":102.72,"VAL2":98.747,"VAL3":17725.0},{"DT":"2025/12/30","VAL1":102.57,"VAL2":99.499,"VAL3":17860.0},{"DT":"2026/01/02","VAL1":104.89,"VAL2":99.499,"VAL3":17860.0},{"DT":"2026/01/05","VAL1":108.49,"VAL2":98.301,"VAL3":17645.0},{"DT":"2026/01/06","VAL1":110.15,"VAL2":98.022,"VAL3":17595.0},{"DT":"2026/01/07","VAL1":110.77,"VAL2":98.524,"VAL3":17685.0},{"DT":"2026/01/08","VAL1":110.8,"VAL2":99.777,"VAL3":17910.0},{"DT":"2026/01/09","VAL1":111.63,"VAL2":99.777,"VAL3":17910.0},{"DT":"2026/01/12","VAL1":112.56,"VAL2":101.448,"VAL3":18210.0},{"DT":"2026/01/13","VAL1":114.21,"VAL2":101.114,"VAL3":18150.0},{"DT":"2026/01/14","VAL1":114.96,"VAL2":101.365,"VAL3":18195.0},{"DT":"2026/01/15","VAL1":116.77,"VAL2":102.284,"VAL3":18360.0},{"DT":"2026/01/16","VAL1":117.82,"VAL2":102.368,"VAL3":18375.0},{"DT":"2026/01/19","VAL1":119.37,"VAL2":102.006,"VAL3":18310.0},{"DT":"2026/01/20","VAL1":118.91,"VAL2":100.195,"VAL3":17985.0},{"DT":"2026/01/21","VAL1":119.5,"VAL2":99.109,"VAL3":17790.0},{"DT":"2026/01/22","VAL1":120.54,"VAL2":99.972,"VAL3":17945.0},{"DT":"2026/01/23","VAL1":121.45,"VAL2":100.641,"VAL3":18065.0},{"DT":"2026/01/26","VAL1":120.47,"VAL2":99.554,"VAL3":17870.0},{"DT":"2026/01/27","VAL1":123.76,"VAL2":100.084,"VAL3":17965.0},{"DT":"2026/01/28","VAL1":125.85,"VAL2":97.604,"VAL3":17520.0},{"DT":"2026/01/29","VAL1":127.08,"VAL2":96.63,"VAL3":17345.0},{"DT":"2026/01/30","VAL1":127.16,"VAL2":97.103,"VAL3":17430.0},{"DT":"2026/02/02","VAL1":120.47,"VAL2":99.638,"VAL3":17885.0},{"DT":"2026/02/03","VAL1":128.71,"VAL2":97.075,"VAL3":17425.0},{"DT":"2026/02/04","VAL1":130.73,"VAL2":97.744,"VAL3":17545.0},{"DT":"2026/02/05","VAL1":125.68,"VAL2":98.914,"VAL3":17755.0},{"DT":"2026/02/06","VAL1":123.86,"VAL2":100.78,"VAL3":18090.0},{"DT":"2026/02/09","VAL1":128.95,"VAL2":99.582,"VAL3":17875.0},{"DT":"2026/02/10","VAL1":129.04,"VAL2":100.306,"VAL3":18005.0},{"DT":"2026/02/11","VAL1":130.32,"VAL2":101.421,"VAL3":18205.0},{"DT":"2026/02/12","VAL1":134.41,"VAL2":100.0,"VAL3":17950.0},{"DT":"2026/02/13","VAL1":134.04,"VAL2":102.563,"VAL3":18410.0},{"DT":"2026/02/19","VAL1":138.18,"VAL2":102.981,"VAL3":18485.0},{"DT":"2026/02/20","VAL1":141.37,"VAL2":103.955,"VAL3":18660.0},{"DT":"2026/02/23","VAL1":142.29,"VAL2":103.51,"VAL3":18580.0},{"DT":"2026/02/24","VAL1":145.3,"VAL2":103.37,"VAL3":18555.0},{"DT":"2026/02/25","VAL1":148.08,"VAL2":102.869,"VAL3":18465.0},{"DT":"2026/02/26","VAL1":153.51,"VAL2":102.869,"VAL3":18465.0},{"DT":"2026/02/27","VAL1":151.98,"VAL2":105.014,"VAL3":18850.0},{"DT":"2026/03/03","VAL1":140.97,"VAL2":105.181,"VAL3":18880.0},{"DT":"2026/03/04","VAL1":123.97,"VAL2":105.432,"VAL3":18925.0},{"DT":"2026/03/05","VAL1":135.91,"VAL2":103.649,"VAL3":18605.0},{"DT":"2026/03/06","VAL1":135.93,"VAL2":104.373,"VAL3":18735.0},{"DT":"2026/03/09","VAL1":127.83,"VAL2":104.234,"VAL3":18710.0},{"DT":"2026/03/10","VAL1":134.66,"VAL2":104.624,"VAL3":18780.0},{"DT":"2026/03/11","VAL1":136.54,"VAL2":102.925,"VAL3":18475.0},{"DT":"2026/03/12","VAL1":135.89,"VAL2":100.529,"VAL3":18045.0},{"DT":"2026/03/13","VAL1":133.55,"VAL2":101.281,"VAL3":18180.0},{"DT":"2026/03/16","VAL1":135.08,"VAL2":101.448,"VAL3":18210.0},{"DT":"2026/03/17","VAL1":137.28,"VAL2":101.588,"VAL3":18235.0},{"DT":"2026/03/18","VAL1":144.21,"VAL2":102.535,"VAL3":18405.0},{"DT":"2026/03/19","VAL1":140.27,"VAL2":101.838,"VAL3":18280.0},{"DT":"2026/03/20","VAL1":140.71,"VAL2":103.482,"VAL3":18575.0},{"DT":"2026/03/23","VAL1":131.57,"VAL2":100.39,"VAL3":18020.0},{"DT":"2026/03/24","VAL1":135.18,"VAL2":100.111,"VAL3":17970.0},{"DT":"2026/03/25","VAL1":137.33,"VAL2":101.114,"VAL3":18150.0},{"DT":"2026/03/26","VAL1":132.9,"VAL2":101.198,"VAL3":18165.0},{"DT":"2026/03/27","VAL1":132.38,"VAL2":100.529,"VAL3":18045.0},{"DT":"2026/03/30","VAL1":128.44,"VAL2":101.365,"VAL3":18195.0},{"DT":"2026/03/31","VAL1":122.97,"VAL2":103.955,"VAL3":18660.0},{"DT":"2026/04/01","VAL1":133.35,"VAL2":102.423,"VAL3":18385.0},{"DT":"2026/04/02","VAL1":127.39,"VAL2":101.086,"VAL3":18145.0},{"DT":"2026/04/03","VAL1":130.88,"VAL2":102.479,"VAL3":18395.0},{"DT":"2026/04/06","VAL1":132.66,"VAL2":101.448,"VAL3":18210.0},{"DT":"2026/04/07","VAL1":133.74,"VAL2":101.504,"VAL3":18220.0},{"DT":"2026/04/08","VAL1":142.93,"VAL2":101.504,"VAL3":18220.0},{"DT":"2026/04/09","VAL1":140.63,"VAL2":101.003,"VAL3":18130.0},{"DT":"2026/04/10","VAL1":142.6,"VAL2":100.669,"VAL3":18070.0},{"DT":"2026/04/13","VAL1":141.38,"VAL2":99.972,"VAL3":17945.0},{"DT":"2026/04/14","VAL1":145.25,"VAL2":100.919,"VAL3":18115.0},{"DT":"2026/04/15","VAL1":148.26,"VAL2":101.281,"VAL3":18180.0},{"DT":"2026/04/16","VAL1":151.54,"VAL2":100.139,"VAL3":17975.0},{"DT":"2026/04/17","VAL1":150.71,"VAL2":99.61,"VAL3":17880.0},{"DT":"2026/04/20","VAL1":151.37,"VAL2":100.279,"VAL3":18000.0},{"DT":"2026/04/21","VAL1":155.49,"VAL2":100.529,"VAL3":18045.0},{"DT":"2026/04/22","VAL1":156.21,"VAL2":100.418,"VAL3":18025.0},{"DT":"2026/04/23","VAL1":157.62,"VAL2":99.805,"VAL3":17915.0},{"DT":"2026/04/24","VAL1":157.61,"VAL2":100.195,"VAL3":17985.0},{"DT":"2026/04/27","VAL1":161.0,"VAL2":99.387,"VAL3":17840.0},{"DT":"2026/04/28","VAL1":161.64,"VAL2":98.524,"VAL3":17685.0},{"DT":"2026/04/29","VAL1":162.85,"VAL2":99.359,"VAL3":17835.0},{"DT":"2026/04/30","VAL1":160.61,"VAL2":97.716,"VAL3":17540.0},{"DT":"2026/05/04","VAL1":168.84,"VAL2":97.716,"VAL3":17540.0},{"DT":"2026/05/06","VAL1":179.73,"VAL2":96.379,"VAL3":17300.0},{"DT":"2026/05/07","VAL1":182.3,"VAL2":97.799,"VAL3":17555.0},{"DT":"2026/05/08","VAL1":182.49,"VAL2":98.022,"VAL3":17595.0},{"DT":"2026/05/11","VAL1":190.39,"VAL2":98.189,"VAL3":17625.0},{"DT":"2026/05/12","VAL1":186.03,"VAL2":98.468,"VAL3":17675.0},{"DT":"2026/05/13","VAL1":190.92,"VAL2":97.827,"VAL3":17560.0},{"DT":"2026/05/14","VAL1":194.26,"VAL2":97.354,"VAL3":17475.0},{"DT":"2026/05/15","VAL1":182.38,"VAL2":97.075,"VAL3":17425.0},{"DT":"2026/05/18","VAL1":182.93,"VAL2":94.847,"VAL3":17025.0},{"DT":"2026/05/19","VAL1":176.99,"VAL2":95.181,"VAL3":17085.0},{"DT":"2026/05/20","VAL1":175.46,"VAL2":94.262,"VAL3":16920.0},{"DT":"2026/05/21","VAL1":190.22,"VAL2":95.46,"VAL3":17135.0},{"DT":"2026/05/22","VAL1":191.01,"VAL2":97.465,"VAL3":17495.0},{"DT":"2026/05/26","VAL1":195.87,"VAL2":98.384,"VAL3":17660.0},{"DT":"2026/05/27","VAL1":200.28,"VAL2":98.663,"VAL3":17710.0},{"DT":"2026/05/28","VAL1":199.22,"VAL2":98.189,"VAL3":17625.0},{"DT":"2026/05/29","VAL1":206.3,"VAL2":100.696,"VAL3":18075.0},{"DT":"2026/06/01","VAL1":213.9,"VAL2":99.694,"VAL3":17895.0},{"DT":"2026/06/02","VAL1":214.22,"VAL2":101.699,"VAL3":18255.0},{"DT":"2026/06/04","VAL1":210.28,"VAL2":101.616,"VAL3":18240.0},{"DT":"2026/06/05","VAL1":198.62,"VAL2":102.674,"VAL3":18430.0},{"DT":"2026/06/08","VAL1":182.16,"VAL2":100.808,"VAL3":18095.0},{"DT":"2026/06/09","VAL1":197.07,"VAL2":99.276,"VAL3":17820.0},{"DT":"2026/06/10","VAL1":188.16,"VAL2":100.279,"VAL3":18000.0},{"DT":"2026/06/11","VAL1":188.97,"VAL2":100.501,"VAL3":18040.0},{"DT":"2026/06/12","VAL1":197.72,"VAL2":101.838,"VAL3":18280.0},{"DT":"2026/06/15","VAL1":208.0,"VAL2":102.256,"VAL3":18355.0},{"DT":"2026/06/16","VAL1":212.4,"VAL2":100.919,"VAL3":18115.0},{"DT":"2026/06/17","VAL1":215.75,"VAL2":102.089,"VAL3":18325.0},{"DT":"2026/06/18","VAL1":220.61,"VAL2":104.624,"VAL3":18780.0},{"DT":"2026/06/19","VAL1":220.33,"VAL2":104.54,"VAL3":18765.0},{"DT":"2026/06/22","VAL1":221.84,"VAL2":104.54,"VAL3":18765.0},{"DT":"2026/06/23","VAL1":199.67,"VAL2":103.872,"VAL3":18645.0},{"DT":"2026/06/24","VAL1":206.18,"VAL2":103.928,"VAL3":18655.0},{"DT":"2026/06/25","VAL1":217.36,"VAL2":106.713,"VAL3":19155.0},{"DT":"2026/06/26","VAL1":204.72,"VAL2":106.462,"VAL3":19110.0},{"DT":"2026/06/29","VAL1":204.32,"VAL2":106.908,"VAL3":19190.0},{"DT":"2026/06/30","VAL1":206.31,"VAL2":107.326,"VAL3":19265.0},{"DT":"2026/07/01","VAL1":202.1,"VAL2":104.958,"VAL3":18840.0},{"DT":"2026/07/02","VAL1":186.15,"VAL2":103.872,"VAL3":18645.0},{"DT":"2026/07/03","VAL1":196.86,"VAL2":101.922,"VAL3":18295.0},{"DT":"2026/07/06","VAL1":195.96,"VAL2":102.173,"VAL3":18340.0},{"DT":"2026/07/07","VAL1":186.35,"VAL2":101.198,"VAL3":18165.0},{"DT":"2026/07/08","VAL1":176.38,"VAL2":97.855,"VAL3":17565.0},{"DT":"2026/07/09","VAL1":177.48,"VAL2":97.799,"VAL3":17555.0},{"DT":"2026/07/10","VAL1":181.96,"VAL2":98.022,"VAL3":17595.0},{"DT":"2026/07/13","VAL1":165.67,"VAL2":97.549,"VAL3":17510.0},{"DT":"2026/07/14","VAL1":166.89,"VAL2":96.379,"VAL3":17300.0},{"DT":"2026/07/15","VAL1":177.3,"VAL2":95.599,"VAL3":17160.0},{"DT":"2026/07/16","VAL1":166.01,"VAL2":95.794,"VAL3":17195.0},{"DT":"2026/07/20","VAL1":158.6,"VAL2":96.128,"VAL3":17255.0},{"DT":"2026/07/21","VAL1":164.24,"VAL2":94.624,"VAL3":16985.0},{"DT":"2026/07/22","VAL1":165.45,"VAL2":94.568,"VAL3":16975.0},{"DT":"2026/07/23","VAL1":172.73,"VAL2":93.37,"VAL3":16760.0},{"DT":"2026/07/24","VAL1":162.84,"VAL2":92.73,"VAL3":16645.0},{"DT":"2026/07/27","VAL1":164.43,"VAL2":94.29,"VAL3":16925.0},{"DT":"2026/07/28","VAL1":146.61,"VAL2":93.955,"VAL3":16865.0},{"DT":"2026/07/29","VAL1":137.84,"VAL2":93.705,"VAL3":16820.0},{"DT":"2026/07/30","VAL1":136.14,"VAL2":89.192,"VAL3":16010.0},{"DT":"2026/07/31","VAL1":160.53,"VAL2":89.638,"VAL3":16090.0},{"DT":"2026/08/03","VAL1":152.3,"VAL2":88.886,"VAL3":15955.0},{"DT":"2026/08/04","VAL1":154.77,"VAL2":88.691,"VAL3":15920.0},{"DT":"2026/08/05","VAL1":160.6,"VAL2":90.501,"VAL3":16245.0},{"DT":"2026/08/06","VAL1":153.25,"VAL2":90.362,"VAL3":16220.0},{"DT":"2026/08/07","VAL1":152.33,"VAL2":88.273,"VAL3":15845.0},{"DT":"2026/08/10","VAL1":153.33,"VAL2":88.914,"VAL3":15960.0},{"DT":"2026/08/11","VAL1":154.44,"VAL2":87.549,"VAL3":15715.0},{"DT":"2026/08/12","VAL1":160.13,"VAL2":88.05,"VAL3":15805.0},{"DT":"2026/08/13","VAL1":165.83,"VAL2":87.994,"VAL3":15795.0},{"DT":"2026/08/14","VAL1":169.84,"VAL2":88.384,"VAL3":15865.0},{"DT":"2026/08/18","VAL1":167.21,"VAL2":85.432,"VAL3":15335.0},{"DT":"2026/08/19","VAL1":157.5,"VAL2":85.85,"VAL3":15410.0},{"DT":"2026/08/20","VAL1":166.79,"VAL2":87.883,"VAL3":15775.0},{"DT":"2026/08/21","VAL1":168.25,"VAL2":85.71,"VAL3":15385.0},{"DT":"2026/08/24","VAL1":163.0,"VAL2":85.599,"VAL3":15365.0},{"DT":"2026/08/25","VAL1":164.11,"VAL2":86.351,"VAL3":15500.0},{"DT":"2026/08/26","VAL1":165.71,"VAL2":87.465,"VAL3":15700.0},{"DT":"2026/08/27","VAL1":168.24,"VAL2":87.66,"VAL3":15735.0},{"DT":"2026/08/28","VAL1":165.24,"VAL2":86.462,"VAL3":15520.0},{"DT":"2026/08/31","VAL1":165.99,"VAL2":85.822,"VAL3":15405.0},{"DT":"2026/09/01","VAL1":166.38,"VAL2":84.318,"VAL3":15135.0},{"DT":"2026/09/02","VAL1":159.73,"VAL2":84.15,"VAL3":15105.0},{"DT":"2026/09/03","VAL1":160.14,"VAL2":84.401,"VAL3":15150.0},{"DT":"2026/09/04","VAL1":162.76,"VAL2":84.206,"VAL3":15115.0},{"DT":"2026/09/07","VAL1":170.26,"VAL2":83.343,"VAL3":14960.0},{"DT":"2026/09/08","VAL1":169.27,"VAL2":83.565,"VAL3":15000.0},{"DT":"2026/09/09","VAL1":171.63,"VAL2":83.175,"VAL3":14930.0},{"DT":"2026/09/10","VAL1":171.2,"VAL2":82.256,"VAL3":14765.0},{"DT":"2026/09/11","VAL1":168.18,"VAL2":80.975,"VAL3":14535.0},{"DT":"2026/09/14","VAL1":162.69,"VAL2":80.891,"VAL3":14520.0},{"DT":"2026/09/15","VAL1":161.3,"VAL2":81.253,"VAL3":14585.0},{"DT":"2026/09/16","VAL1":163.51,"VAL2":82.256,"VAL3":14765.0},{"DT":"2026/09/17","VAL1":163.45,"VAL2":83.565,"VAL3":15000.0},{"DT":"2026/09/18","VAL1":167.8,"VAL2":84.958,"VAL3":15250.0},{"DT":"2026/09/21","VAL1":170.56,"VAL2":84.708,"VAL3":15205.0},{"DT":"2026/09/22","VAL1":170.81,"VAL2":83.565,"VAL3":15000.0},{"DT":"2026/09/23","VAL1":172.34,"VAL2":83.259,"VAL3":14945.0},{"DT":"2026/09/28","VAL1":167.69,"VAL2":78.301,"VAL3":14055.0},{"DT":"2026/09/29","VAL1":167.23,"VAL2":76.769,"VAL3":13780.0},{"DT":"2026/09/30","VAL1":166.43,"VAL2":76.852,"VAL3":13795.0},{"DT":"2026/10/01","VAL1":169.68,"VAL2":75.515,"VAL3":13555.0},{"DT":"2026/10/02","VAL1":170.46,"VAL2":75.209,"VAL3":13500.0},{"DT":"2026/10/06","VAL1":168.95,"VAL2":73.788,"VAL3":13245.0},{"DT":"2026/10/07","VAL1":165.6,"VAL2":73.259,"VAL3":13150.0},{"DT":"2026/10/08","VAL1":161.27,"VAL2":73.12,"VAL3":13125.0},{"DT":"2026/10/12","VAL1":155.39,"VAL2":75.014,"VAL3":13465.0},{"DT":"2026/10/13","VAL1":146.89,"VAL2":76.435,"VAL3":13720.0},{"DT":"2026/10/14","VAL1":146.25,"VAL2":76.128,"VAL3":13665.0},{"DT":"2026/10/15","VAL1":135.18,"VAL2":78.886,"VAL3":14160.0},{"DT":"2026/10/16","VAL1":137.96,"VAL2":78.663,"VAL3":14120.0},{"DT":"2026/10/19","VAL1":140.39,"VAL2":79.276,"VAL3":14230.0},{"DT":"2026/10/20","VAL1":135.15,"VAL2":77.939,"VAL3":13990.0},{"DT":"2026/10/21","VAL1":139.6,"VAL2":78.134,"VAL3":14025.0},{"DT":"2026/10/22","VAL1":134.69,"VAL2":79.471,"VAL3":14265.0},{"DT":"2026/10/23","VAL1":135.09,"VAL2":81.588,"VAL3":14645.0},{"DT":"2026/10/26","VAL1":133.12,"VAL2":81.393,"VAL3":14610.0},{"DT":"2026/10/27","VAL1":137.23,"VAL2":81.783,"VAL3":14680.0},{"DT":"2026/10/28","VAL1":146.34,"VAL2":81.532,"VAL3":14635.0},{"DT":"2026/10/29","VAL1":144.52,"VAL2":81.421,"VAL3":14615.0},{"DT":"2026/10/30","VAL1":139.48,"VAL2":82.368,"VAL3":14785.0},{"DT":"2026/11/02","VAL1":142.6,"VAL2":82.34,"VAL3":14780.0},{"DT":"2026/11/03","VAL1":137.49,"VAL2":82.674,"VAL3":14840.0},{"DT":"2026/11/04","VAL1":138.34,"VAL2":82.061,"VAL3":14730.0},{"DT":"2026/11/05","VAL1":131.04,"VAL2":83.983,"VAL3":15075.0},{"DT":"2026/11/06","VAL1":123.15,"VAL2":84.68,"VAL3":15200.0},{"DT":"2026/11/09","VAL1":122.15,"VAL2":83.649,"VAL3":15015.0},{"DT":"2026/11/10","VAL1":127.52,"VAL2":83.482,"VAL3":14985.0},{"DT":"2026/11/11","VAL1":130.83,"VAL2":80.836,"VAL3":14510.0},{"DT":"2026/11/12","VAL1":130.04,"VAL2":81.114,"VAL3":14560.0},{"DT":"2026/11/13","VAL1":128.77,"VAL2":78.468,"VAL3":14085.0},{"DT":"2026/11/16","VAL1":124.14,"VAL2":78.245,"VAL3":14045.0},{"DT":"2026/11/17","VAL1":120.93,"VAL2":78.357,"VAL3":14065.0},{"DT":"2026/11/18","VAL1":123.34,"VAL2":78.022,"VAL3":14005.0},{"DT":"2026/11/19","VAL1":125.05,"VAL2":79.192,"VAL3":14215.0},{"DT":"2026/11/20","VAL1":118.53,"VAL2":80.418,"VAL3":14435.0},{"DT":"2026/11/23","VAL1":114.6,"VAL2":82.145,"VAL3":14745.0},{"DT":"2026/11/24","VAL1":121.84,"VAL2":82.758,"VAL3":14855.0},{"DT":"2026/11/25","VAL1":114.33,"VAL2":82.981,"VAL3":14895.0},{"DT":"2026/11/26","VAL1":114.67,"VAL2":83.955,"VAL3":15070.0},{"DT":"2026/11/27","VAL1":119.64,"VAL2":82.479,"VAL3":14805.0},{"DT":"2026/11/30","VAL1":127.08,"VAL2":80.975,"VAL3":14535.0},{"DT":"2026/12/01","VAL1":128.62,"VAL2":80.474,"VAL3":14445.0},{"DT":"2026/12/02","VAL1":130.19,"VAL2":78.83,"VAL3":14150.0},{"DT":"2026/12/03","VAL1":134.31,"VAL2":78.83,"VAL3":14150.0},{"DT":"2026/12/04","VAL1":127.57,"VAL2":79.304,"VAL3":14235.0},{"DT":"2026/12/07","VAL1":127.15,"VAL2":78.997,"VAL3":14180.0},{"DT":"2026/12/08","VAL1":129.69,"VAL2":80.056,"VAL3":14370.0},{"DT":"2026/12/09","VAL1":128.04,"VAL2":80.0,"VAL3":14360.0},{"DT":"2026/12/10","VAL1":130.24,"VAL2":81.031,"VAL3":14545.0},{"DT":"2026/12/11","VAL1":123.26,"VAL2":82.897,"VAL3":14880.0},{"DT":"2026/12/14","VAL1":124.89,"VAL2":82.396,"VAL3":14790.0},{"DT":"2026/12/15","VAL1":121.94,"VAL2":83.928,"VAL3":15065.0},{"DT":"2026/12/16","VAL1":122.66,"VAL2":84.875,"VAL3":15235.0},{"DT":"2026/12/17","VAL1":125.44,"VAL2":82.284,"VAL3":14770.0},{"DT":"2026/12/18","VAL1":125.36,"VAL2":81.114,"VAL3":14560.0},{"DT":"2026/12/21","VAL1":128.76,"VAL2":80.557,"VAL3":14460.0},{"DT":"2026/12/22","VAL1":125.92,"VAL2":80.529,"VAL3":14455.0},{"DT":"2026/12/23","VAL1":127.13,"VAL2":79.972,"VAL3":14355.0},{"DT":"2026/12/24","VAL1":127.69,"VAL2":79.944,"VAL3":14350.0}],"header":[{"ID":"DT","NM":"기준일","DIGIT":-1},{"ID":"VAL1","NM":"KOSPI(좌)","DIGIT":2},{"ID":"VAL2","NM":"한투 레버리지미국채30년 ETN(좌)","DIGIT":2},{"ID":"VAL3","NM":"주가(우)","DIGIT":0}]},
+                idxChart: {"data":[{"NM":"T 4 1/2 11/15/54","VAL1":20.00},{"NM":"T 4 3/4 05/15/55","VAL1":20.00},{"NM":"T 4 3/4 08/15/55","VAL1":20.00},{"NM":"T 4 5/8 02/15/55","VAL1":20.00},{"NM":"T 4 5/8 11/15/55","VAL1":20.00}],"header":[{"ID":"NM","NM":"종목명","DIGIT":-1},{"ID":"VAL1","NM":"구성비","DIGIT":2}]},
+                prcChart : {"data":[{"DT":"2026/01/30","VAL1":-0.02,"VAL2":17433.50,"VAL3":17430.0},{"DT":"2026/02/02","VAL1":-0.19,"VAL2":17919.47,"VAL3":17885.0},{"DT":"2026/02/03","VAL1":0.09,"VAL2":17409.93,"VAL3":17425.0},{"DT":"2026/02/04","VAL1":0.07,"VAL2":17532.67,"VAL3":17545.0},{"DT":"2026/02/05","VAL1":0.13,"VAL2":17732.52,"VAL3":17755.0},{"DT":"2026/02/06","VAL1":-0.12,"VAL2":18111.83,"VAL3":18090.0},{"DT":"2026/02/09","VAL1":0.26,"VAL2":17828.32,"VAL3":17875.0},{"DT":"2026/02/10","VAL1":0.01,"VAL2":18003.98,"VAL3":18005.0},{"DT":"2026/02/11","VAL1":-0.02,"VAL2":18208.35,"VAL3":18205.0},{"DT":"2026/02/12","VAL1":-0.28,"VAL2":17999.78,"VAL3":17950.0},{"DT":"2026/02/13","VAL1":0.23,"VAL2":18367.56,"VAL3":18410.0},{"DT":"2026/02/19","VAL1":0.09,"VAL2":18467.50,"VAL3":18485.0},{"DT":"2026/02/20","VAL1":0.04,"VAL2":18652.02,"VAL3":18660.0},{"DT":"2026/02/23","VAL1":0.57,"VAL2":18475.59,"VAL3":18580.0},{"DT":"2026/02/24","VAL1":-0.14,"VAL2":18581.12,"VAL3":18555.0},{"DT":"2026/02/25","VAL1":0.34,"VAL2":18402.13,"VAL3":18465.0},{"DT":"2026/02/26","VAL1":0.03,"VAL2":18459.27,"VAL3":18465.0},{"DT":"2026/02/27","VAL1":-0.06,"VAL2":18861.65,"VAL3":18850.0},{"DT":"2026/03/03","VAL1":0.11,"VAL2":18858.62,"VAL3":18880.0},{"DT":"2026/03/04","VAL1":-0.15,"VAL2":18953.21,"VAL3":18925.0},{"DT":"2026/03/05","VAL1":-0.12,"VAL2":18626.45,"VAL3":18605.0},{"DT":"2026/03/06","VAL1":-0.08,"VAL2":18749.20,"VAL3":18735.0},{"DT":"2026/03/09","VAL1":-0.29,"VAL2":18765.07,"VAL3":18710.0},{"DT":"2026/03/10","VAL1":-0.20,"VAL2":18818.39,"VAL3":18780.0},{"DT":"2026/03/11","VAL1":0.39,"VAL2":18402.42,"VAL3":18475.0},{"DT":"2026/03/12","VAL1":-0.10,"VAL2":18063.22,"VAL3":18045.0},{"DT":"2026/03/13","VAL1":0.23,"VAL2":18138.87,"VAL3":18180.0},{"DT":"2026/03/16","VAL1":0.07,"VAL2":18197.23,"VAL3":18210.0},{"DT":"2026/03/17","VAL1":0.12,"VAL2":18212.90,"VAL3":18235.0},{"DT":"2026/03/18","VAL1":-0.03,"VAL2":18411.07,"VAL3":18405.0},{"DT":"2026/03/19","VAL1":-0.11,"VAL2":18299.99,"VAL3":18280.0},{"DT":"2026/03/20","VAL1":0.64,"VAL2":18457.28,"VAL3":18575.0},{"DT":"2026/03/23","VAL1":0.13,"VAL2":17996.33,"VAL3":18020.0},{"DT":"2026/01/29","VAL1":0.12,"VAL2":17324.98,"VAL3":17345.0},{"DT":"2026/01/28","VAL1":-0.06,"VAL2":17531.31,"VAL3":17520.0},{"DT":"2026/01/27","VAL1":-0.08,"VAL2":17980.15,"VAL3":17965.0},{"DT":"2026/01/26","VAL1":-0.37,"VAL2":17937.00,"VAL3":17870.0},{"DT":"2026/01/23","VAL1":-0.38,"VAL2":18133.08,"VAL3":18065.0},{"DT":"2026/01/22","VAL1":0.07,"VAL2":17931.74,"VAL3":17945.0},{"DT":"2026/01/21","VAL1":-0.18,"VAL2":17822.51,"VAL3":17790.0},{"DT":"2026/01/20","VAL1":0.71,"VAL2":17858.24,"VAL3":17985.0},{"DT":"2026/01/19","VAL1":0.82,"VAL2":18161.45,"VAL3":18310.0},{"DT":"2026/01/16","VAL1":-0.08,"VAL2":18390.35,"VAL3":18375.0},{"DT":"2026/01/15","VAL1":-0.11,"VAL2":18380.50,"VAL3":18360.0},{"DT":"2026/01/14","VAL1":-0.34,"VAL2":18257.30,"VAL3":18195.0},{"DT":"2026/01/13","VAL1":0.30,"VAL2":18095.83,"VAL3":18150.0},{"DT":"2026/01/12","VAL1":1.14,"VAL2":18004.31,"VAL3":18210.0},{"DT":"2026/01/09","VAL1":0.14,"VAL2":17885.03,"VAL3":17910.0},{"DT":"2026/01/08","VAL1":-0.18,"VAL2":17942.98,"VAL3":17910.0},{"DT":"2026/01/07","VAL1":-0.22,"VAL2":17724.22,"VAL3":17685.0},{"DT":"2026/01/06","VAL1":0.05,"VAL2":17586.39,"VAL3":17595.0},{"DT":"2026/01/05","VAL1":-0.06,"VAL2":17655.22,"VAL3":17645.0},{"DT":"2026/01/02","VAL1":1.89,"VAL2":17528.52,"VAL3":17860.0},{"DT":"2025/12/30","VAL1":-0.13,"VAL2":17882.36,"VAL3":17860.0},{"DT":"2025/12/29","VAL1":-0.66,"VAL2":17842.88,"VAL3":17725.0},{"DT":"2026/03/24","VAL1":-0.07,"VAL2":17981.70,"VAL3":17970.0},{"DT":"2026/03/25","VAL1":0.32,"VAL2":18092.67,"VAL3":18150.0},{"DT":"2026/03/26","VAL1":0.06,"VAL2":18154.78,"VAL3":18165.0},{"DT":"2026/03/27","VAL1":0.32,"VAL2":17986.77,"VAL3":18045.0},{"DT":"2026/03/30","VAL1":-0.05,"VAL2":18203.23,"VAL3":18195.0},{"DT":"2026/03/31","VAL1":0.31,"VAL2":18601.41,"VAL3":18660.0},{"DT":"2026/04/01","VAL1":-0.48,"VAL2":18473.39,"VAL3":18385.0},{"DT":"2026/04/02","VAL1":-0.22,"VAL2":18184.89,"VAL3":18145.0},{"DT":"2026/04/03","VAL1":-0.07,"VAL2":18407.67,"VAL3":18395.0},{"DT":"2026/04/06","VAL1":0.15,"VAL2":18183.33,"VAL3":18210.0},{"DT":"2026/04/07","VAL1":-0.24,"VAL2":18264.54,"VAL3":18220.0},{"DT":"2026/04/08","VAL1":0.20,"VAL2":18184.33,"VAL3":18220.0},{"DT":"2026/04/09","VAL1":0.04,"VAL2":18123.20,"VAL3":18130.0},{"DT":"2026/04/10","VAL1":-0.01,"VAL2":18071.18,"VAL3":18070.0},{"DT":"2026/04/13","VAL1":-0.31,"VAL2":18001.38,"VAL3":17945.0},{"DT":"2026/04/14","VAL1":-0.15,"VAL2":18141.96,"VAL3":18115.0},{"DT":"2026/04/15","VAL1":0.10,"VAL2":18162.11,"VAL3":18180.0},{"DT":"2026/04/16","VAL1":-0.20,"VAL2":18011.41,"VAL3":17975.0},{"DT":"2026/04/17","VAL1":-0.07,"VAL2":17892.74,"VAL3":17880.0},{"DT":"2026/04/20","VAL1":0.01,"VAL2":17998.14,"VAL3":18000.0},{"DT":"2026/04/21","VAL1":0.26,"VAL2":17999.03,"VAL3":18045.0},{"DT":"2026/04/22","VAL1":0.16,"VAL2":17995.74,"VAL3":18025.0},{"DT":"2026/04/23","VAL1":-0.21,"VAL2":17953.09,"VAL3":17915.0},{"DT":"2026/04/24","VAL1":-0.47,"VAL2":18069.33,"VAL3":17985.0},{"DT":"2026/04/27","VAL1":0.10,"VAL2":17821.78,"VAL3":17840.0},{"DT":"2026/04/28","VAL1":0.38,"VAL2":17618.87,"VAL3":17685.0},{"DT":"2026/04/29","VAL1":0.16,"VAL2":17805.82,"VAL3":17835.0},{"DT":"2026/04/30","VAL1":-0.15,"VAL2":17566.17,"VAL3":17540.0},{"DT":"2026/05/04","VAL1":0.09,"VAL2":17524.95,"VAL3":17540.0},{"DT":"2026/05/06","VAL1":-1.05,"VAL2":17483.38,"VAL3":17300.0},{"DT":"2026/05/07","VAL1":-0.63,"VAL2":17665.71,"VAL3":17555.0},{"DT":"2026/05/08","VAL1":-0.13,"VAL2":17618.73,"VAL3":17595.0},{"DT":"2026/05/11","VAL1":-0.04,"VAL2":17631.69,"VAL3":17625.0},{"DT":"2026/05/12","VAL1":0.15,"VAL2":17649.25,"VAL3":17675.0},{"DT":"2026/05/14","VAL1":-0.08,"VAL2":17489.86,"VAL3":17475.0},{"DT":"2026/05/15","VAL1":0.44,"VAL2":17349.35,"VAL3":17425.0},{"DT":"2026/05/18","VAL1":0.08,"VAL2":17010.77,"VAL3":17025.0},{"DT":"2026/05/19","VAL1":-0.05,"VAL2":17093.32,"VAL3":17085.0},{"DT":"2026/05/20","VAL1":-0.10,"VAL2":16936.18,"VAL3":16920.0},{"DT":"2026/05/21","VAL1":-0.10,"VAL2":17152.58,"VAL3":17135.0},{"DT":"2026/05/22","VAL1":0.07,"VAL2":17482.40,"VAL3":17495.0},{"DT":"2026/05/26","VAL1":0.01,"VAL2":17658.61,"VAL3":17660.0},{"DT":"2026/05/27","VAL1":-0.21,"VAL2":17747.49,"VAL3":17710.0},{"DT":"2026/05/28","VAL1":-0.15,"VAL2":17652.27,"VAL3":17625.0},{"DT":"2026/05/29","VAL1":0.29,"VAL2":18023.48,"VAL3":18075.0},{"DT":"2026/06/01","VAL1":-0.02,"VAL2":17899.41,"VAL3":17895.0},{"DT":"2026/06/02","VAL1":0.09,"VAL2":18239.09,"VAL3":18255.0},{"DT":"2026/06/04","VAL1":-0.11,"VAL2":18260.32,"VAL3":18240.0},{"DT":"2026/06/05","VAL1":-0.10,"VAL2":18447.95,"VAL3":18430.0},{"DT":"2026/06/08","VAL1":0.08,"VAL2":18079.79,"VAL3":18095.0},{"DT":"2026/06/09","VAL1":0.09,"VAL2":17804.62,"VAL3":17820.0},{"DT":"2026/06/10","VAL1":-0.22,"VAL2":18039.50,"VAL3":18000.0},{"DT":"2026/06/11","VAL1":-0.07,"VAL2":18052.26,"VAL3":18040.0},{"DT":"2026/06/12","VAL1":-0.15,"VAL2":18307.31,"VAL3":18280.0},{"DT":"2026/06/15","VAL1":0.19,"VAL2":18319.39,"VAL3":18355.0},{"DT":"2026/06/16","VAL1":-0.23,"VAL2":18157.29,"VAL3":18115.0},{"DT":"2026/06/17","VAL1":-0.21,"VAL2":18362.75,"VAL3":18325.0},{"DT":"2026/06/18","VAL1":-0.22,"VAL2":18821.04,"VAL3":18780.0},{"DT":"2026/06/19","VAL1":0.11,"VAL2":18744.34,"VAL3":18765.0},{"DT":"2026/06/22","VAL1":0.25,"VAL2":18718.90,"VAL3":18765.0},{"DT":"2026/06/23","VAL1":-0.31,"VAL2":18702.10,"VAL3":18645.0},{"DT":"2026/06/24","VAL1":-0.64,"VAL2":18774.36,"VAL3":18655.0},{"DT":"2026/06/25","VAL1":0.08,"VAL2":19139.31,"VAL3":19155.0},{"DT":"2026/06/26","VAL1":0.24,"VAL2":19063.60,"VAL3":19110.0},{"DT":"2026/06/29","VAL1":-0.01,"VAL2":19192.36,"VAL3":19190.0},{"DT":"2026/06/30","VAL1":-0.18,"VAL2":19299.05,"VAL3":19265.0},{"DT":"2026/07/01","VAL1":0.49,"VAL2":18748.91,"VAL3":18840.0},{"DT":"2026/07/02","VAL1":0.07,"VAL2":18632.20,"VAL3":18645.0},{"DT":"2026/07/03","VAL1":0.21,"VAL2":18256.00,"VAL3":18295.0},{"DT":"2026/07/06","VAL1":-0.30,"VAL2":18395.96,"VAL3":18340.0},{"DT":"2026/07/07","VAL1":0.16,"VAL2":18136.67,"VAL3":18165.0},{"DT":"2026/07/08","VAL1":0.01,"VAL2":17562.64,"VAL3":17565.0},{"DT":"2026/07/09","VAL1":-0.01,"VAL2":17556.82,"VAL3":17555.0},{"DT":"2026/07/10","VAL1":-0.36,"VAL2":17658.31,"VAL3":17595.0},{"DT":"2026/07/13","VAL1":-0.08,"VAL2":17524.86,"VAL3":17510.0},{"DT":"2026/07/14","VAL1":0.47,"VAL2":17219.79,"VAL3":17300.0},{"DT":"2026/07/15","VAL1":0.35,"VAL2":17100.32,"VAL3":17160.0},{"DT":"2026/07/16","VAL1":0.28,"VAL2":17146.40,"VAL3":17195.0},{"DT":"2026/07/20","VAL1":0.47,"VAL2":17174.78,"VAL3":17255.0},{"DT":"2026/07/21","VAL1":0.13,"VAL2":16963.28,"VAL3":16985.0},{"DT":"2026/07/22","VAL1":0.18,"VAL2":16945.34,"VAL3":16975.0},{"DT":"2026/07/23","VAL1":0.29,"VAL2":16712.34,"VAL3":16760.0},{"DT":"2026/07/24","VAL1":0.04,"VAL2":16638.92,"VAL3":16645.0},{"DT":"2026/07/27","VAL1":0.01,"VAL2":16923.44,"VAL3":16925.0},{"DT":"2026/07/28","VAL1":-0.20,"VAL2":16899.50,"VAL3":16865.0},{"DT":"2026/07/29","VAL1":0.13,"VAL2":16798.48,"VAL3":16820.0},{"DT":"2026/07/30","VAL1":-0.46,"VAL2":16083.79,"VAL3":16010.0},{"DT":"2026/07/31","VAL1":-0.15,"VAL2":16114.07,"VAL3":16090.0},{"DT":"2026/08/03","VAL1":0.09,"VAL2":15940.16,"VAL3":15955.0},{"DT":"2026/08/04","VAL1":-0.25,"VAL2":15960.53,"VAL3":15920.0},{"DT":"2026/08/05","VAL1":0.09,"VAL2":16230.59,"VAL3":16245.0},{"DT":"2026/08/06","VAL1":0.34,"VAL2":16165.65,"VAL3":16220.0},{"DT":"2026/08/07","VAL1":-0.06,"VAL2":15854.84,"VAL3":15845.0},{"DT":"2026/08/10","VAL1":-0.12,"VAL2":15979.70,"VAL3":15960.0},{"DT":"2026/08/11","VAL1":0.73,"VAL2":15600.69,"VAL3":15715.0},{"DT":"2026/08/12","VAL1":-0.01,"VAL2":15806.20,"VAL3":15805.0},{"DT":"2026/08/13","VAL1":0.02,"VAL2":15792.60,"VAL3":15795.0},{"DT":"2026/08/14","VAL1":0.28,"VAL2":15820.46,"VAL3":15865.0},{"DT":"2026/08/18","VAL1":0.02,"VAL2":15332.01,"VAL3":15335.0},{"DT":"2026/08/19","VAL1":-0.13,"VAL2":15430.48,"VAL3":15410.0},{"DT":"2026/08/20","VAL1":0.49,"VAL2":15697.60,"VAL3":15775.0},{"DT":"2026/08/21","VAL1":-0.38,"VAL2":15443.72,"VAL3":15385.0},{"DT":"2026/08/24","VAL1":-0.23,"VAL2":15400.89,"VAL3":15365.0},{"DT":"2026/08/25","VAL1":0.03,"VAL2":15494.85,"VAL3":15500.0},{"DT":"2026/08/26","VAL1":-0.04,"VAL2":15705.89,"VAL3":15700.0},{"DT":"2026/08/27","VAL1":-0.09,"VAL2":15749.18,"VAL3":15735.0},{"DT":"2026/08/28","VAL1":0.16,"VAL2":15495.83,"VAL3":15520.0},{"DT":"2026/08/31","VAL1":-0.03,"VAL2":15408.94,"VAL3":15405.0},{"DT":"2026/09/01","VAL1":-0.02,"VAL2":15138.43,"VAL3":15135.0},{"DT":"2026/09/02","VAL1":0.19,"VAL2":15076.00,"VAL3":15105.0},{"DT":"2026/09/03","VAL1":-0.01,"VAL2":15152.07,"VAL3":15150.0},{"DT":"2026/09/04","VAL1":0.16,"VAL2":15090.49,"VAL3":15115.0},{"DT":"2026/09/07","VAL1":0.11,"VAL2":14944.17,"VAL3":14960.0},{"DT":"2026/09/08","VAL1":0.59,"VAL2":14912.13,"VAL3":15000.0},{"DT":"2026/09/09","VAL1":0.36,"VAL2":14876.57,"VAL3":14930.0},{"DT":"2026/09/10","VAL1":0.10,"VAL2":14750.63,"VAL3":14765.0},{"DT":"2026/09/11","VAL1":0.01,"VAL2":14532.98,"VAL3":14535.0},{"DT":"2026/09/14","VAL1":-0.16,"VAL2":14543.97,"VAL3":14520.0},{"DT":"2026/09/15","VAL1":0.29,"VAL2":14543.47,"VAL3":14585.0},{"DT":"2026/09/16","VAL1":0.25,"VAL2":14728.57,"VAL3":14765.0},{"DT":"2026/09/17","VAL1":-0.39,"VAL2":15058.84,"VAL3":15000.0},{"DT":"2026/09/18","VAL1":-0.45,"VAL2":15319.32,"VAL3":15250.0},{"DT":"2026/09/21","VAL1":0.27,"VAL2":15164.36,"VAL3":15205.0},{"DT":"2026/09/22","VAL1":0.25,"VAL2":14962.71,"VAL3":15000.0},{"DT":"2026/09/23","VAL1":-0.26,"VAL2":14983.91,"VAL3":14945.0},{"DT":"2026/09/28","VAL1":-0.17,"VAL2":14078.41,"VAL3":14055.0},{"DT":"2026/09/29","VAL1":-0.49,"VAL2":13847.71,"VAL3":13780.0},{"DT":"2026/09/30","VAL1":-0.06,"VAL2":13802.67,"VAL3":13795.0},{"DT":"2026/10/01","VAL1":1.04,"VAL2":13416.10,"VAL3":13555.0},{"DT":"2026/10/02","VAL1":-0.12,"VAL2":13516.67,"VAL3":13500.0},{"DT":"2026/10/06","VAL1":-0.80,"VAL2":13352.33,"VAL3":13245.0},{"DT":"2026/10/07","VAL1":-0.02,"VAL2":13152.77,"VAL3":13150.0},{"DT":"2026/10/08","VAL1":0.59,"VAL2":13047.97,"VAL3":13125.0},{"DT":"2026/10/12","VAL1":0.15,"VAL2":13445.03,"VAL3":13465.0},{"DT":"2026/10/13","VAL1":-0.22,"VAL2":13749.69,"VAL3":13720.0},{"DT":"2026/10/14","VAL1":-0.01,"VAL2":13666.56,"VAL3":13665.0},{"DT":"2026/10/15","VAL1":-0.20,"VAL2":14188.83,"VAL3":14160.0},{"DT":"2026/10/16","VAL1":0.01,"VAL2":14117.96,"VAL3":14120.0},{"DT":"2026/10/19","VAL1":0.35,"VAL2":14180.42,"VAL3":14230.0},{"DT":"2026/10/20","VAL1":0.02,"VAL2":13986.89,"VAL3":13990.0},{"DT":"2026/10/21","VAL1":-0.30,"VAL2":14066.63,"VAL3":14025.0},{"DT":"2026/10/22","VAL1":0.13,"VAL2":14246.99,"VAL3":14265.0},{"DT":"2026/10/23","VAL1":0.16,"VAL2":14621.65,"VAL3":14645.0},{"DT":"2026/10/26","VAL1":0.27,"VAL2":14569.95,"VAL3":14610.0},{"DT":"2026/10/27","VAL1":0.34,"VAL2":14630.16,"VAL3":14680.0},{"DT":"2026/10/28","VAL1":0.18,"VAL2":14609.19,"VAL3":14635.0},{"DT":"2026/10/29","VAL1":0.01,"VAL2":14614.16,"VAL3":14615.0},{"DT":"2026/10/30","VAL1":0.23,"VAL2":14750.46,"VAL3":14785.0},{"DT":"2026/11/02","VAL1":-0.39,"VAL2":14837.28,"VAL3":14780.0},{"DT":"2026/11/03","VAL1":0.06,"VAL2":14830.54,"VAL3":14840.0},{"DT":"2026/11/04","VAL1":-0.05,"VAL2":14737.90,"VAL3":14730.0},{"DT":"2026/11/05","VAL1":0.11,"VAL2":15057.85,"VAL3":15075.0},{"DT":"2026/11/06","VAL1":0.12,"VAL2":15181.61,"VAL3":15200.0},{"DT":"2026/11/09","VAL1":-0.46,"VAL2":15084.85,"VAL3":15015.0},{"DT":"2026/11/10","VAL1":0.63,"VAL2":14891.29,"VAL3":14985.0},{"DT":"2026/11/11","VAL1":0.22,"VAL2":14478.29,"VAL3":14510.0},{"DT":"2026/11/12","VAL1":0.68,"VAL2":14460.99,"VAL3":14560.0},{"DT":"2026/11/13","VAL1":-0.16,"VAL2":14106.87,"VAL3":14085.0},{"DT":"2026/11/16","VAL1":0.07,"VAL2":14035.82,"VAL3":14045.0},{"DT":"2026/11/17","VAL1":0.30,"VAL2":14022.45,"VAL3":14065.0},{"DT":"2026/11/18","VAL1":-0.79,"VAL2":14116.33,"VAL3":14005.0},{"DT":"2026/11/19","VAL1":0.09,"VAL2":14202.39,"VAL3":14215.0},{"DT":"2026/11/20","VAL1":0.06,"VAL2":14427.03,"VAL3":14435.0},{"DT":"2026/11/23","VAL1":0.02,"VAL2":14741.81,"VAL3":14745.0},{"DT":"2026/11/24","VAL1":0.24,"VAL2":14819.06,"VAL3":14855.0},{"DT":"2026/11/25","VAL1":-0.66,"VAL2":14993.27,"VAL3":14895.0},{"DT":"2026/11/26","VAL1":0.05,"VAL2":15062.95,"VAL3":15070.0},{"DT":"2026/11/27","VAL1":-0.02,"VAL2":14808.27,"VAL3":14805.0},{"DT":"2026/11/30","VAL1":0.07,"VAL2":14524.35,"VAL3":14535.0},{"DT":"2026/12/01","VAL1":0.04,"VAL2":14439.73,"VAL3":14445.0},{"DT":"2026/12/02","VAL1":-0.33,"VAL2":14196.90,"VAL3":14150.0},{"DT":"2026/12/03","VAL1":0.29,"VAL2":14109.29,"VAL3":14150.0},{"DT":"2026/12/04","VAL1":0.13,"VAL2":14215.97,"VAL3":14235.0},{"DT":"2026/12/07","VAL1":-0.05,"VAL2":14186.46,"VAL3":14180.0},{"DT":"2026/12/08","VAL1":0.02,"VAL2":14367.24,"VAL3":14370.0},{"DT":"2026/12/09","VAL1":0.00,"VAL2":14360.13,"VAL3":14360.0},{"DT":"2026/12/10","VAL1":-0.19,"VAL2":14572.11,"VAL3":14545.0},{"DT":"2026/12/11","VAL1":0.24,"VAL2":14844.76,"VAL3":14880.0},{"DT":"2026/12/14","VAL1":0.05,"VAL2":14782.37,"VAL3":14790.0},{"DT":"2026/12/15","VAL1":-0.37,"VAL2":15121.01,"VAL3":15065.0},{"DT":"2026/12/16","VAL1":0.00,"VAL2":15234.57,"VAL3":15235.0},{"DT":"2026/12/17","VAL1":0.10,"VAL2":14755.88,"VAL3":14770.0},{"DT":"2026/12/18","VAL1":0.13,"VAL2":14540.82,"VAL3":14560.0},{"DT":"2026/12/21","VAL1":0.16,"VAL2":14436.52,"VAL3":14460.0},{"DT":"2026/12/22","VAL1":0.05,"VAL2":14447.85,"VAL3":14455.0},{"DT":"2026/12/23","VAL1":0.03,"VAL2":14350.68,"VAL3":14355.0},{"DT":"2026/12/24","VAL1":0.06,"VAL2":14341.44,"VAL3":14350.0}],"header":[{"ID":"DT","NM":"일자","DIGIT":-1},{"ID":"VAL1","NM":"괴리율(우,%)","DIGIT":2},{"ID":"VAL2","NM":"지표가치(좌,원)","DIGIT":2},{"ID":"VAL3","NM":"전일종가 (좌,원)","DIGIT":0}]},
+                trendChart: {"data":[{"DT":"2025/12/24","VAL1":0.0,"VAL2":17950.0},{"DT":"2025/12/26","VAL1":0.0,"VAL2":17865.0},{"DT":"2025/12/29","VAL1":0.0,"VAL2":17725.0},{"DT":"2025/12/30","VAL1":0.0,"VAL2":17860.0},{"DT":"2026/01/02","VAL1":0.0,"VAL2":17860.0},{"DT":"2026/01/05","VAL1":0.0,"VAL2":17645.0},{"DT":"2026/01/06","VAL1":0.0,"VAL2":17595.0},{"DT":"2026/01/07","VAL1":0.0,"VAL2":17685.0},{"DT":"2026/01/08","VAL1":0.0,"VAL2":17910.0},{"DT":"2026/01/09","VAL1":0.0,"VAL2":17910.0},{"DT":"2026/01/12","VAL1":0.0,"VAL2":18210.0},{"DT":"2026/01/13","VAL1":0.0,"VAL2":18150.0},{"DT":"2026/01/14","VAL1":0.0,"VAL2":18195.0},{"DT":"2026/01/15","VAL1":0.0,"VAL2":18360.0},{"DT":"2026/01/16","VAL1":0.0,"VAL2":18375.0},{"DT":"2026/01/19","VAL1":0.0,"VAL2":18310.0},{"DT":"2026/01/20","VAL1":0.0,"VAL2":17985.0},{"DT":"2026/01/21","VAL1":0.0,"VAL2":17790.0},{"DT":"2026/01/22","VAL1":0.0,"VAL2":17945.0},{"DT":"2026/01/23","VAL1":0.0,"VAL2":18065.0},{"DT":"2026/01/26","VAL1":0.0,"VAL2":17870.0},{"DT":"2026/01/27","VAL1":0.0,"VAL2":17965.0},{"DT":"2026/01/28","VAL1":0.0,"VAL2":17520.0},{"DT":"2026/01/29","VAL1":0.0,"VAL2":17345.0},{"DT":"2026/01/30","VAL1":0.0,"VAL2":17430.0},{"DT":"2026/02/02","VAL1":0.0,"VAL2":17885.0},{"DT":"2026/02/03","VAL1":0.0,"VAL2":17425.0},{"DT":"2026/02/04","VAL1":0.0,"VAL2":17545.0},{"DT":"2026/02/05","VAL1":0.0,"VAL2":17755.0},{"DT":"2026/02/06","VAL1":0.0,"VAL2":18090.0},{"DT":"2026/02/09","VAL1":0.0,"VAL2":17875.0},{"DT":"2026/02/10","VAL1":0.0,"VAL2":18005.0},{"DT":"2026/02/11","VAL1":0.0,"VAL2":18205.0},{"DT":"2026/02/12","VAL1":0.0,"VAL2":17950.0},{"DT":"2026/02/13","VAL1":0.0,"VAL2":18410.0},{"DT":"2026/02/19","VAL1":0.0,"VAL2":18485.0},{"DT":"2026/02/20","VAL1":0.0,"VAL2":18660.0},{"DT":"2026/02/23","VAL1":0.0,"VAL2":18580.0},{"DT":"2026/02/24","VAL1":0.0,"VAL2":18555.0},{"DT":"2026/02/25","VAL1":0.0,"VAL2":18465.0},{"DT":"2026/02/26","VAL1":0.0,"VAL2":18465.0},{"DT":"2026/02/27","VAL1":0.0,"VAL2":18850.0},{"DT":"2026/03/03","VAL1":0.0,"VAL2":18880.0},{"DT":"2026/03/04","VAL1":0.0,"VAL2":18925.0},{"DT":"2026/03/05","VAL1":0.0,"VAL2":18605.0},{"DT":"2026/03/06","VAL1":0.0,"VAL2":18735.0},{"DT":"2026/03/09","VAL1":0.0,"VAL2":18710.0},{"DT":"2026/03/10","VAL1":0.0,"VAL2":18780.0},{"DT":"2026/03/11","VAL1":0.0,"VAL2":18475.0},{"DT":"2026/03/12","VAL1":1.0,"VAL2":18045.0},{"DT":"2026/03/13","VAL1":0.0,"VAL2":18180.0},{"DT":"2026/03/16","VAL1":0.0,"VAL2":18210.0},{"DT":"2026/03/17","VAL1":0.0,"VAL2":18235.0},{"DT":"2026/03/18","VAL1":0.0,"VAL2":18405.0},{"DT":"2026/03/19","VAL1":0.0,"VAL2":18280.0},{"DT":"2026/03/20","VAL1":0.0,"VAL2":18575.0},{"DT":"2026/03/23","VAL1":0.0,"VAL2":18020.0},{"DT":"2026/03/24","VAL1":85.0,"VAL2":17970.0},{"DT":"2026/03/25","VAL1":0.0,"VAL2":18150.0},{"DT":"2026/03/26","VAL1":0.0,"VAL2":18165.0},{"DT":"2026/03/27","VAL1":0.0,"VAL2":18045.0},{"DT":"2026/03/30","VAL1":0.0,"VAL2":18195.0},{"DT":"2026/03/31","VAL1":0.0,"VAL2":18660.0},{"DT":"2026/04/01","VAL1":0.0,"VAL2":18385.0},{"DT":"2026/04/02","VAL1":0.0,"VAL2":18145.0},{"DT":"2026/04/03","VAL1":0.0,"VAL2":18395.0},{"DT":"2026/04/06","VAL1":0.0,"VAL2":18210.0},{"DT":"2026/04/07","VAL1":0.0,"VAL2":18220.0},{"DT":"2026/04/08","VAL1":0.0,"VAL2":18220.0},{"DT":"2026/04/09","VAL1":0.0,"VAL2":18130.0},{"DT":"2026/04/10","VAL1":0.0,"VAL2":18070.0},{"DT":"2026/04/13","VAL1":0.0,"VAL2":17945.0},{"DT":"2026/04/14","VAL1":0.0,"VAL2":18115.0},{"DT":"2026/04/15","VAL1":0.0,"VAL2":18180.0},{"DT":"2026/04/16","VAL1":20.0,"VAL2":17975.0},{"DT":"2026/04/17","VAL1":0.0,"VAL2":17880.0},{"DT":"2026/04/20","VAL1":0.0,"VAL2":18000.0},{"DT":"2026/04/21","VAL1":0.0,"VAL2":18045.0},{"DT":"2026/04/22","VAL1":0.0,"VAL2":18025.0},{"DT":"2026/04/23","VAL1":0.0,"VAL2":17915.0},{"DT":"2026/04/24","VAL1":0.0,"VAL2":17985.0},{"DT":"2026/04/27","VAL1":20.0,"VAL2":17840.0},{"DT":"2026/04/28","VAL1":0.0,"VAL2":17685.0},{"DT":"2026/04/29","VAL1":0.0,"VAL2":17835.0},{"DT":"2026/04/30","VAL1":0.0,"VAL2":17540.0},{"DT":"2026/05/04","VAL1":0.0,"VAL2":17540.0},{"DT":"2026/05/06","VAL1":0.0,"VAL2":17300.0},{"DT":"2026/05/07","VAL1":0.0,"VAL2":17555.0},{"DT":"2026/05/08","VAL1":0.0,"VAL2":17595.0},{"DT":"2026/05/11","VAL1":0.0,"VAL2":17625.0},{"DT":"2026/05/12","VAL1":0.0,"VAL2":17675.0},{"DT":"2026/05/13","VAL1":0.0,"VAL2":17560.0},{"DT":"2026/05/14","VAL1":0.0,"VAL2":17475.0},{"DT":"2026/05/15","VAL1":0.0,"VAL2":17425.0},{"DT":"2026/05/18","VAL1":0.0,"VAL2":17025.0},{"DT":"2026/05/19","VAL1":0.0,"VAL2":17085.0},{"DT":"2026/05/20","VAL1":0.0,"VAL2":16920.0},{"DT":"2026/05/21","VAL1":0.0,"VAL2":17135.0},{"DT":"2026/05/22","VAL1":0.0,"VAL2":17495.0},{"DT":"2026/05/26","VAL1":0.0,"VAL2":17660.0},{"DT":"2026/05/27","VAL1":0.0,"VAL2":17710.0},{"DT":"2026/05/28","VAL1":0.0,"VAL2":17625.0},{"DT":"2026/05/29","VAL1":0.0,"VAL2":18075.0},{"DT":"2026/06/01","VAL1":0.0,"VAL2":17895.0},{"DT":"2026/06/02","VAL1":0.0,"VAL2":18255.0},{"DT":"2026/06/04","VAL1":0.0,"VAL2":18240.0},{"DT":"2026/06/05","VAL1":0.0,"VAL2":18430.0},{"DT":"2026/06/08","VAL1":0.0,"VAL2":18095.0},{"DT":"2026/06/09","VAL1":0.0,"VAL2":17820.0},{"DT":"2026/06/10","VAL1":0.0,"VAL2":18000.0},{"DT":"2026/06/11","VAL1":0.0,"VAL2":18040.0},{"DT":"2026/06/12","VAL1":0.0,"VAL2":18280.0},{"DT":"2026/06/15","VAL1":0.0,"VAL2":18355.0},{"DT":"2026/06/16","VAL1":0.0,"VAL2":18115.0},{"DT":"2026/06/17","VAL1":0.0,"VAL2":18325.0},{"DT":"2026/06/18","VAL1":0.0,"VAL2":18780.0},{"DT":"2026/06/19","VAL1":0.0,"VAL2":18765.0},{"DT":"2026/06/22","VAL1":0.0,"VAL2":18765.0},{"DT":"2026/06/23","VAL1":0.0,"VAL2":18645.0},{"DT":"2026/06/24","VAL1":0.0,"VAL2":18655.0},{"DT":"2026/06/25","VAL1":0.0,"VAL2":19155.0},{"DT":"2026/06/26","VAL1":0.0,"VAL2":19110.0},{"DT":"2026/06/29","VAL1":0.0,"VAL2":19190.0},{"DT":"2026/06/30","VAL1":0.0,"VAL2":19265.0},{"DT":"2026/07/01","VAL1":0.0,"VAL2":18840.0},{"DT":"2026/07/02","VAL1":0.0,"VAL2":18645.0},{"DT":"2026/07/03","VAL1":0.0,"VAL2":18295.0},{"DT":"2026/07/06","VAL1":0.0,"VAL2":18340.0},{"DT":"2026/07/07","VAL1":0.0,"VAL2":18165.0},{"DT":"2026/07/08","VAL1":0.0,"VAL2":17565.0},{"DT":"2026/07/09","VAL1":0.0,"VAL2":17555.0},{"DT":"2026/07/10","VAL1":0.0,"VAL2":17595.0},{"DT":"2026/07/13","VAL1":0.0,"VAL2":17510.0},{"DT":"2026/07/14","VAL1":0.0,"VAL2":17300.0},{"DT":"2026/07/15","VAL1":0.0,"VAL2":17160.0},{"DT":"2026/07/16","VAL1":0.0,"VAL2":17195.0},{"DT":"2026/07/20","VAL1":0.0,"VAL2":17255.0},{"DT":"2026/07/21","VAL1":0.0,"VAL2":16985.0},{"DT":"2026/07/22","VAL1":0.0,"VAL2":16975.0},{"DT":"2026/07/23","VAL1":0.0,"VAL2":16760.0},{"DT":"2026/07/24","VAL1":0.0,"VAL2":16645.0},{"DT":"2026/07/27","VAL1":0.0,"VAL2":16925.0},{"DT":"2026/07/28","VAL1":0.0,"VAL2":16865.0},{"DT":"2026/07/29","VAL1":0.0,"VAL2":16820.0},{"DT":"2026/07/30","VAL1":0.0,"VAL2":16010.0},{"DT":"2026/07/31","VAL1":0.0,"VAL2":16090.0},{"DT":"2026/08/03","VAL1":0.0,"VAL2":15955.0},{"DT":"2026/08/04","VAL1":0.0,"VAL2":15920.0},{"DT":"2026/08/05","VAL1":0.0,"VAL2":16245.0},{"DT":"2026/08/06","VAL1":0.0,"VAL2":16220.0},{"DT":"2026/08/07","VAL1":0.0,"VAL2":15845.0},{"DT":"2026/08/10","VAL1":0.0,"VAL2":15960.0},{"DT":"2026/08/11","VAL1":0.0,"VAL2":15715.0},{"DT":"2026/08/12","VAL1":0.0,"VAL2":15805.0},{"DT":"2026/08/13","VAL1":0.0,"VAL2":15795.0},{"DT":"2026/08/14","VAL1":0.0,"VAL2":15865.0},{"DT":"2026/08/18","VAL1":0.0,"VAL2":15335.0},{"DT":"2026/08/19","VAL1":0.0,"VAL2":15410.0},{"DT":"2026/08/20","VAL1":0.0,"VAL2":15775.0},{"DT":"2026/08/21","VAL1":0.0,"VAL2":15385.0},{"DT":"2026/08/24","VAL1":0.0,"VAL2":15365.0},{"DT":"2026/08/25","VAL1":0.0,"VAL2":15500.0},{"DT":"2026/08/26","VAL1":0.0,"VAL2":15700.0},{"DT":"2026/08/27","VAL1":0.0,"VAL2":15735.0},{"DT":"2026/08/28","VAL1":0.0,"VAL2":15520.0},{"DT":"2026/08/31","VAL1":0.0,"VAL2":15405.0},{"DT":"2026/09/01","VAL1":0.0,"VAL2":15135.0},{"DT":"2026/09/02","VAL1":0.0,"VAL2":15105.0},{"DT":"2026/09/03","VAL1":0.0,"VAL2":15150.0},{"DT":"2026/09/04","VAL1":0.0,"VAL2":15115.0},{"DT":"2026/09/07","VAL1":0.0,"VAL2":14960.0},{"DT":"2026/09/08","VAL1":0.0,"VAL2":15000.0},{"DT":"2026/09/09","VAL1":0.0,"VAL2":14930.0},{"DT":"2026/09/10","VAL1":0.0,"VAL2":14765.0},{"DT":"2026/09/11","VAL1":0.0,"VAL2":14535.0},{"DT":"2026/09/14","VAL1":0.0,"VAL2":14520.0},{"DT":"2026/09/15","VAL1":0.0,"VAL2":14585.0},{"DT":"2026/09/16","VAL1":0.0,"VAL2":14765.0},{"DT":"2026/09/17","VAL1":0.0,"VAL2":15000.0},{"DT":"2026/09/18","VAL1":0.0,"VAL2":15250.0},{"DT":"2026/09/21","VAL1":0.0,"VAL2":15205.0},{"DT":"2026/09/22","VAL1":0.0,"VAL2":15000.0},{"DT":"2026/09/23","VAL1":0.0,"VAL2":14945.0},{"DT":"2026/09/28","VAL1":0.0,"VAL2":14055.0},{"DT":"2026/09/29","VAL1":0.0,"VAL2":13780.0},{"DT":"2026/09/30","VAL1":5.0,"VAL2":13795.0},{"DT":"2026/10/01","VAL1":5.0,"VAL2":13555.0},{"DT":"2026/10/02","VAL1":1.0,"VAL2":13500.0},{"DT":"2026/10/06","VAL1":12.0,"VAL2":13245.0},{"DT":"2026/10/07","VAL1":3.0,"VAL2":13150.0},{"DT":"2026/10/08","VAL1":16.0,"VAL2":13125.0},{"DT":"2026/10/12","VAL1":41.0,"VAL2":13465.0},{"DT":"2026/10/13","VAL1":2.0,"VAL2":13720.0},{"DT":"2026/10/14","VAL1":1.0,"VAL2":13665.0},{"DT":"2026/10/15","VAL1":4.0,"VAL2":14160.0},{"DT":"2026/10/16","VAL1":1.0,"VAL2":14120.0},{"DT":"2026/10/19","VAL1":1.0,"VAL2":14230.0},{"DT":"2026/10/20","VAL1":1.0,"VAL2":13990.0},{"DT":"2026/10/21","VAL1":1.0,"VAL2":14025.0},{"DT":"2026/10/22","VAL1":1.0,"VAL2":14265.0},{"DT":"2026/10/23","VAL1":1.0,"VAL2":14645.0},{"DT":"2026/10/26","VAL1":1.0,"VAL2":14610.0},{"DT":"2026/10/27","VAL1":1.0,"VAL2":14680.0},{"DT":"2026/10/28","VAL1":1.0,"VAL2":14635.0},{"DT":"2026/10/29","VAL1":1.0,"VAL2":14615.0},{"DT":"2026/10/30","VAL1":1.0,"VAL2":14785.0},{"DT":"2026/11/02","VAL1":12.0,"VAL2":14780.0},{"DT":"2026/11/03","VAL1":0.0,"VAL2":14840.0},{"DT":"2026/11/04","VAL1":0.0,"VAL2":14730.0},{"DT":"2026/11/05","VAL1":0.0,"VAL2":15075.0},{"DT":"2026/11/06","VAL1":0.0,"VAL2":15200.0},{"DT":"2026/11/09","VAL1":0.0,"VAL2":15015.0},{"DT":"2026/11/10","VAL1":55.0,"VAL2":14985.0},{"DT":"2026/11/11","VAL1":43.0,"VAL2":14510.0},{"DT":"2026/11/12","VAL1":11.0,"VAL2":14560.0},{"DT":"2026/11/13","VAL1":38.0,"VAL2":14085.0},{"DT":"2026/11/16","VAL1":0.0,"VAL2":14045.0},{"DT":"2026/11/17","VAL1":55.0,"VAL2":14065.0},{"DT":"2026/11/18","VAL1":11.0,"VAL2":14005.0},{"DT":"2026/11/19","VAL1":0.0,"VAL2":14215.0},{"DT":"2026/11/20","VAL1":0.0,"VAL2":14435.0},{"DT":"2026/11/23","VAL1":1.0,"VAL2":14745.0},{"DT":"2026/11/24","VAL1":0.0,"VAL2":14855.0},{"DT":"2026/11/25","VAL1":0.0,"VAL2":14895.0},{"DT":"2026/11/26","VAL1":0.0,"VAL2":15070.0},{"DT":"2026/11/27","VAL1":0.0,"VAL2":14805.0},{"DT":"2026/11/30","VAL1":0.0,"VAL2":14535.0},{"DT":"2026/12/01","VAL1":0.0,"VAL2":14445.0},{"DT":"2026/12/02","VAL1":0.0,"VAL2":14150.0},{"DT":"2026/12/03","VAL1":3.0,"VAL2":14150.0},{"DT":"2026/12/04","VAL1":0.0,"VAL2":14235.0},{"DT":"2026/12/07","VAL1":0.0,"VAL2":14180.0},{"DT":"2026/12/08","VAL1":0.0,"VAL2":14370.0},{"DT":"2026/12/09","VAL1":0.0,"VAL2":14360.0},{"DT":"2026/12/10","VAL1":0.0,"VAL2":14545.0},{"DT":"2026/12/11","VAL1":1.0,"VAL2":14880.0},{"DT":"2026/12/14","VAL1":0.0,"VAL2":14790.0},{"DT":"2026/12/15","VAL1":4.0,"VAL2":15065.0},{"DT":"2026/12/16","VAL1":3.0,"VAL2":15235.0},{"DT":"2026/12/17","VAL1":0.0,"VAL2":14770.0},{"DT":"2026/12/18","VAL1":1.0,"VAL2":14560.0},{"DT":"2026/12/21","VAL1":0.0,"VAL2":14460.0},{"DT":"2026/12/22","VAL1":0.0,"VAL2":14455.0},{"DT":"2026/12/23","VAL1":0.0,"VAL2":14355.0},{"DT":"2026/12/24","VAL1":11.0,"VAL2":14350.0}],"header":[{"ID":"DT","NM":"일자","DIGIT":-1},{"ID":"VAL1","NM":"거래량(우,주)","DIGIT":0},{"ID":"VAL2","NM":"종가(좌,원)","DIGIT":0}]},
+            });
+        });
+    </script>
+
+</body>
+</html>
